@@ -1,0 +1,341 @@
+﻿  Generating the build script.
+  Reading the asset graph.
+  Checking for updates.
+  Updating the asset graph.
+  Building, incremental build.
+  0s freezed on 30 inputs; lib/core/di/dependency_injection.dart
+  0s freezed on 30 inputs: 1 skipped; lib/core/localization/localization_controller.dart
+  0s freezed on 30 inputs: 30 skipped
+  0s json_serializable on 60 inputs; lib/core/di/dependency_injection.dart
+  0s json_serializable on 60 inputs: 60 skipped
+  0s source_gen:combining_builder on 60 inputs; lib/core/di/dependency_injection.dart
+  0s source_gen:combining_builder on 60 inputs: 60 skipped
+  Running the post build.
+  Writing the asset graph.
+E freezed on lib/main.dart:
+  PackageNotFoundException: flutter_gen
+E json_serializable on lib/core/di/dependency_injection.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/core/routes/app_routes.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/core/theme/app_text_styles.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/core/theme/app_theme.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/features/news/data/datasources/news_remote_datasource.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/features/news/data/models/article_model.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/features/news/data/models/news_response_model.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/features/news/data/repositories/news_repository_impl.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/features/news/presentation/views/news_view.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/features/settings/presentation/views/settings_view.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on lib/main.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+E json_serializable on test/widget_test.dart:
+  Bad state: Cannot recurse at later or equal phase 1, already running at: [0]
+  #0      LibraryCycleGraphLoader.libraryCycleOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:442:7)
+  #1      LibraryCycleGraphLoader.libraryCycleGraphOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:473:11)
+  #2      LibraryCycleGraphLoader.transitiveDepsOf (package:build/src/library_cycle_graph/library_cycle_graph_loader.dart:495:25)
+  #3      AnalysisDriverModel._performResolve.<anonymous closure> (package:build_resolvers/src/analysis_driver_model.dart:125:35)
+  #4      TimedActivities._runAsync (package:build_runner_core/src/logging/timed_activities.dart:105:28)
+  #5      TimedActivity.runAsync (package:build_runner_core/src/logging/timed_activities.dart:47:27)
+  #6      AnalysisDriverModel._performResolve (package:build_resolvers/src/analysis_driver_model.dart:119:61)
+  #7      AnalysisDriverModel.performResolve (package:build_resolvers/src/analysis_driver_model.dart:97:13)
+  #8      PerActionResolver._resolveIfNecessary.<anonymous closure>.<anonymous closure> (package:build_resolvers/src/resolver.dart:164:46)
+  #9      _NoOpBuilderActionTracker.trackStage (package:build_runner_core/src/generate/performance_tracker.dart:332:17)
+  #10     BuildStepImpl.trackStage (package:build_runner_core/src/generate/build_step_impl.dart:207:23)
+  #11     PerActionResolver._resolveIfNecessary.<anonymous closure> (package:build_resolvers/src/resolver.dart:162:19)
+  #12     Pool.withResource (package:pool/pool.dart:127:28)
+  <asynchronous suspension>
+  #13     PerActionResolver.libraryFor.<anonymous closure> (package:build_resolvers/src/resolver.dart:144:5)
+  <asynchronous suspension>
+  #14     _Builder.build (package:source_gen/src/builder.dart:105:17)
+  <asynchronous suspension>
+  #15     runBuilder.buildForInput (package:build/src/generate/run_builder.dart:100:7)
+  <asynchronous suspension>
+  #16     Future.wait.<anonymous closure> (dart:async/future.dart:525:21)
+  <asynchronous suspension>
+  #17     BuildLogLogger.scopeLogAsync.<anonymous closure> (package:build_runner_core/src/logging/build_log_logger.dart:58:13)
+  <asynchronous suspension>
+  
+  Failed to build with build_runner in 4s; wrote 0 outputs.

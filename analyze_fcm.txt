@@ -1,0 +1,6 @@
+﻿Analyzing lib...
+
+warning - features\notifications\presentation\controllers\notification_controller.dart:2:8 - Unused import: 'package:flutter/services.dart'. Try removing the import directive. - unused_import
+warning - features\settings\presentation\views\settings_view.dart:103:11 - The value of the local variable 'theme' isn't used. Try removing the variable or using it. - unused_local_variable
+
+2 issues found.

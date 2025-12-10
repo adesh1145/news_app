@@ -1,0 +1,23 @@
+﻿Analyzing lib...
+
+  error - features\news\presentation\views\article_detail_view.dart:5:8 - Target of URI doesn't exist: 'package:flutter_gen/gen_l10n/app_localizations.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - features\news\presentation\views\article_detail_view.dart:18:18 - Undefined name 'AppLocalizations'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - features\news\presentation\views\article_detail_view.dart:120:5 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\news\presentation\views\news_view.dart:3:8 - Target of URI doesn't exist: 'package:flutter_gen/gen_l10n/app_localizations.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - features\news\presentation\views\news_view.dart:19:18 - Undefined name 'AppLocalizations'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - features\news\presentation\views\news_view.dart:36:5 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\news\presentation\views\news_view.dart:68:5 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\news\presentation\views\news_view.dart:119:51 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\news\presentation\views\news_view.dart:141:5 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\news\presentation\views\news_view.dart:194:5 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\news\presentation\views\news_view.dart:233:50 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\news\presentation\views\news_view.dart:261:18 - Undefined name 'AppLocalizations'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - features\settings\presentation\views\settings_view.dart:3:8 - Target of URI doesn't exist: 'package:flutter_gen/gen_l10n/app_localizations.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - features\settings\presentation\views\settings_view.dart:16:18 - Undefined name 'AppLocalizations'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - features\settings\presentation\views\settings_view.dart:95:5 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - features\settings\presentation\views\settings_view.dart:230:5 - Undefined class 'AppLocalizations'. Try changing the name to the name of an existing class, or creating a class with the name 'AppLocalizations'. - undefined_class
+  error - main.dart:9:8 - Target of URI doesn't exist: 'package:flutter_gen/gen_l10n/app_localizations.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - main.dart:75:11 - The values in a const list literal must be constants. Try removing the keyword 'const' from the list literal. - non_constant_list_element
+  error - main.dart:75:11 - Undefined name 'AppLocalizations'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+
+19 issues found.

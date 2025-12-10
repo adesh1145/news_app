@@ -1,0 +1,47 @@
+{
+  "@@locale": "en",
+  "appTitle": "News App",
+  "topHeadlines": "Top Headlines",
+  "latestNews": "Latest News",
+  "categories": "Categories",
+  "settings": "Settings",
+  "darkMode": "Dark Mode",
+  "language": "Language",
+  "notifications": "Notifications",
+  "enableNotifications": "Enable Notifications",
+  "searchNews": "Search news...",
+  "readMore": "Read More",
+  "publishedAt": "Published {time}",
+  "@publishedAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "by": "By {author}",
+  "@by": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "noArticles": "No articles found",
+  "errorLoading": "Error loading news",
+  "retry": "Retry",
+  "all": "All",
+  "business": "Business",
+  "technology": "Technology",
+  "sports": "Sports",
+  "entertainment": "Entertainment",
+  "health": "Health",
+  "science": "Science",
+  "general": "General",
+  "shareArticle": "Share Article",
+  "openInBrowser": "Open in Browser",
+  "theme": "Theme",
+  "lightTheme": "Light",
+  "darkTheme": "Dark",
+  "systemTheme": "System"
+}
